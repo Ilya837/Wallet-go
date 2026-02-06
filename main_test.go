@@ -22,7 +22,7 @@ type createWallet struct {
 type UpdateWallet struct {
 	WalletId      string  `json:"walletId"`
 	OperationType string  `json:"operationType"`
-	Amount        float32 `json:"amount"`
+	Amount        float64 `json:"amount"`
 }
 
 func createUser(name string) error {
